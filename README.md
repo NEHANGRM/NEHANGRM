@@ -22,17 +22,17 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-* 🎓 **Education:** 3rd Year B.Tech Computer Science and Engineering at Amrita Vishwa Vidyapeetham (CGPA: 8.32/10).
-* 🔬 **Experience:** Research Intern at the **Tata Centre for AI & ML, NIT Trichy** designing explainable AI pipelines and RAG frameworks for civic grievance triage.
-* 🏆 **Achievements:** Winner of the **AI FOR ALL Ideathon 2026** and veteran of 15+ hackathons. 
-* 💻 **Competitive Programming:** Solved 150+ problems on LeetCode; Gold Badge in Python & Java on HackerRank.
-* 🌱 **Currently Exploring:** MERN Stack development, Edge Computing, and NLP intent detection.
+*  **Education:** 3rd Year B.Tech Computer Science and Engineering at Amrita Vishwa Vidyapeetham (CGPA: 8.32/10).
+* **Experience:** Research Intern at the **Tata Centre for AI & ML, NIT Trichy** designing explainable AI pipelines and RAG frameworks for civic grievance triage.
+* **Achievements:** Winner of the **AI FOR ALL Ideathon 2026** and veteran of 15+ hackathons. 
+* **Competitive Programming:** Solved 150+ problems on LeetCode; Gold Badge in Python & Java on HackerRank.
+* **Currently Exploring:** MERN Stack development, Edge Computing, and NLP intent detection.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -57,7 +57,7 @@
 
 ---
 
-### 🚀 Top Projects
+### Top Projects
 
 | Project | Description | Technologies |
 |---------|-------------|--------------|
@@ -68,7 +68,7 @@
 
 ---
 
-### 📜 Certifications
+### Certifications
 
 * **Introduction to Machine Learning** - NPTEL IIT Madras
 * **Cyber Security and Privacy** - NPTEL IIT Madras
