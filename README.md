@@ -2,7 +2,7 @@
 
 # Hello there, I'm Nehan G R M 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=B.Tech+CSE+Student+at+Amrita;Full-Stack+Web+Developer;AI%2FML+%26+Edge+Computing+Enthusiast;Hackathon+Winner)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=B.Tech+CSE+Student;Full-Stack+Web+Developer;Aspiring+Software+Engineer;Ex-Research+Intern+at+NIT)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://nehans-portfolio.vercel.app" target="_blank">
@@ -23,17 +23,7 @@
 ---
 
 
-### Tech Stack & Tools
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,java,js,html,css,react,nodejs,express,mongodb,mysql,postgres,git,docker,firebase,vercel,linux,vscode,github&perline=9" />
-  </a>
-</div>
-
----
-
-### 📊 GitHub Statistics
+###  GitHub Statistics
 
 <div align="center">
   
